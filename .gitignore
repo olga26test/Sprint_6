@@ -1,0 +1,5 @@
+.pytest_cache/**
+.venv/**
+__pycache__/**
+pages/__pycache__/**
+tests/__pycache__/**
