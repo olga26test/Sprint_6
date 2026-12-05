@@ -3,3 +3,4 @@
 __pycache__/**
 pages/__pycache__/**
 tests/__pycache__/**
+locators/__pycache__/**

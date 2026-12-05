@@ -25,6 +25,5 @@ class OrderLocators:
     CONFIRM_MODAL = [By.XPATH, "//div[text()='Хотите оформить заказ?']"]
     BUTTON_YES = [By.XPATH, "//button[contains(text(), 'Да')]"]
     RESULT_MODAL = [By.XPATH, "//div[contains(text(), 'Заказ оформлен')]"]
-    BUTTON_LOOK_STATUS = [By.XPATH, "//button[text()='Посмотреть статус']"]
     LOGO_SCOOTER = [By.XPATH, ".//a[@class='Header_LogoScooter__3lsAR']"]
     LOGO_YANDEX = [By.XPATH, ".//a[@class='Header_LogoYandex__3TSOI']"]
